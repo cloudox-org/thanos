@@ -2,7 +2,7 @@
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/thanos/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/thanos/actions/workflows/rpm-build.yml)
 
-Thanos RPM builds for EL8,EL9 and EL10
+Thanos RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
