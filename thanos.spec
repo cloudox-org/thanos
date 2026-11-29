@@ -1,9 +1,9 @@
 %global debug_package %{nil}
 
 Name:	 thanos
-Version: 0.42.4
+Version: 0.42.5
 Release: 1%{?dist}
-Summary: Highly available Prometheus setup with long term storage capabilities.
+Summary: Highly available Prometheus setup with long-term storage capabilities
 License: ASL 2.0
 URL:     https://thanos.io
 
@@ -122,7 +122,12 @@ exit 0
 %dir %attr(750, prometheus, prometheus)%{_sharedstatedir}/%{name}/receive
 
 %changelog
-* Sun Aug 02 2026 Ivan Garcia <igarcia@cloudox.org> - 0.42.4
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.42.5-1
+- Update to 0.42.5
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- 0.42.5: v0.42.4 with eMudhra CA fix
+- Fix spec typos and normalize summary/changelog
+* Sun Aug 02 2026 Ivan Garcia <igarcia@cloudox.org> - 0.42.4-1
 - Initial packaging for the 0.42.4 branch
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.41.0
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.41.0-1
 - Initial packaging for the 0.41.0 branch
